@@ -22,6 +22,7 @@
 * Avoid creating larger commits that contain both trivial and non-trivial changes.
 * Avoid moving and changing requirements in the same commit.
 
+## Considerations for a good requirement:
 
 
 
