@@ -16,13 +16,30 @@
 > The short titles are easier to read and navigate when exploring the table of contents of a document which simplifies understanding of the overall document structure.
 > Example: use "Reset Count" instead of "Counting Semaphores Exposes Ability to Reset Count to Zero".
 
+## Characteristics of a Good Requirement:
+* Unambiguous
+* Testable (verifiable)
+* Clear (concise, terse, simple, precise)
+* Correct
+* Understandable
+* Feasible (realistic, possible)
+* Independent
+* Atomic
+* Necessary
+* Implementation-free (abstract)
+
+## Characteristics of a set of Requirements:
+* Consistent
+* Non redundant
+* Complete
+
+
 ## Pull Request:
 * Adhere to the contribution guidelines of the Zephyr Project: https://docs.zephyrproject.org/latest/contribute/guidelines.html
   * As long as they are applicable to the requirements repository.
 * Avoid creating larger commits that contain both trivial and non-trivial changes.
 * Avoid moving and changing requirements in the same commit.
 
-## Characteristics of a Good Requirement:
 
 
 
